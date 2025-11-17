@@ -1,4 +1,4 @@
-https://access.redhat.com/sites/default/files/attachments/12052018_systemd_6.pdf\
+https://access.redhat.com/sites/default/files/attachments/12052018_systemd_6.pdf \
 
 sudo vi /etc/systemd/system/cia-solr.service\
 
