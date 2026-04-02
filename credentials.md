@@ -18,5 +18,17 @@ For prod\
 Export RAILS_MASTER_KEY=64\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; bash (sourced by bash_profile) in production\
 
+**for production:**\
+must have RAILS_MASTER_KEY in .bashrc\
+must have used bin/rails credentials:edit --environment production to add passwords\
+must have committed the credentials/production.yml/enc\
 export EDITOR=“vi”\
-bin/rails credentials:show --environment production
+bin/rails credentials:show --environment production\
+DB1PW: **\
+TMSPW: **\
+#TMSPW: **\ 
+CIAINDEX2: **\
+CIAINDEX5: **\
+ASPW: **\
+PW1: **\
+secret_key_base: **\ 
