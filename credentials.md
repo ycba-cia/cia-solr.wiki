@@ -18,4 +18,5 @@ For prod\
 Export RAILS_MASTER_KEY=64\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; bash (sourced by bash_profile) in production\
 
-bin/rails credentials:show --environment production\
+export EDITOR=“vi”\
+bin/rails credentials:show --environment production
